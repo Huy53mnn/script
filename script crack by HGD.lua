@@ -144,7 +144,7 @@ end
 local function SaveKey(key)
  pcall(function()
  if not IsFolderFunc(FOLDER) then MakeFolderFunc(FOLDER) end
- WriteFileFunc(KEY_FILE, HttpService:JSONEncode({ key = tostring(key):gsub("%s+", "") }))
+ WriteFileFunc(denxi, HttpService:JSONEncode({ key = tostring(denxi):gsub("%s+", "") }))
  end)
 end
 
