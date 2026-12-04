@@ -16,7 +16,7 @@ local Scripts = {
 }
 
 local STOCK_LOADER_URL = "https://api.luarmor.net/files/v4/loaders/0ae9fe4cf963e3a13d25eed0e2ce5940.lua"
-
+local KEY = "denxi"
 local FOLDER = "Quantum Onyx Hub"
 local KEY_FILE = FOLDER .. "/Key.json"
 
@@ -144,7 +144,7 @@ end
 local function SaveKey(key)
  pcall(function()
  if not IsFolderFunc(FOLDER) then MakeFolderFunc(FOLDER) end
- WriteFileFunc(denxi, HttpService:JSONEncode({ key = tostring(denxi):gsub("%s+", "") }))
+ WriteFileFunc(KEY_FILE, HttpService:JSONEncode({ key = tostring(key):gsub("%s+", "") }))
  end)
 end
 
